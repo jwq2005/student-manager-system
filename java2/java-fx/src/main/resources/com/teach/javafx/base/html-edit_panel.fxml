@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.*?>
+
+<!-- Html编辑显示面板FXML配置文件 对应页面交互控制类 fx:controller="com.teach.javafx.controller.base.HtmlEditController -->
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1000.0" prefWidth="1800.0" style="-fx-background-color: #433D3B;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.base.HtmlEditController">
+   <children>
+      <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="940.0" prefWidth="600.0">
+         <top>
+            <HTMLEditor fx:id="htmlEditor" prefHeight="400.0" prefWidth="600.0">
+               <opaqueInsets>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </opaqueInsets>
+            </HTMLEditor>
+         </top>
+         <center>
+            <TextArea fx:id="textArea" prefHeight="400.0" prefWidth="600.0">
+               <opaqueInsets>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </opaqueInsets>
+         </TextArea>
+         </center>
+         <bottom>
+            <FlowPane alignment="CENTER" BorderPane.alignment="CENTER">
+               <Button mnemonicParsing="false" onAction="#textToHtmlButtonClick" text="文本到HTML">
+                  <FlowPane.margin>
+                     <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                  </FlowPane.margin>
+               </Button>
+               <Button mnemonicParsing="false" onAction="#htmlToTextButtonClick" text="HTML到文本">
+                  <FlowPane.margin>
+                     <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                  </FlowPane.margin>
+               </Button>
+               <Button mnemonicParsing="false" onAction="#viewButtonClick" text="查看">
+                  <FlowPane.margin>
+                     <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                  </FlowPane.margin>
+               </Button>
+               <Button mnemonicParsing="false" onAction="#importButtonClick" text="导入">
+                  <FlowPane.margin>
+                     <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                  </FlowPane.margin>
+               </Button>
+               <Button mnemonicParsing="false" onAction="#exportButtonClick" text="导出">
+                  <FlowPane.margin>
+                     <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                  </FlowPane.margin>
+               </Button>
+            </FlowPane>
+         </bottom>
+         <HBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </HBox.margin>
+         <opaqueInsets>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </opaqueInsets>
+      </BorderPane>
+      <WebView fx:id="webView" prefHeight="800.0" prefWidth="508.0" style="-fx-context-menu-enabled: #433D3B;">
+         <HBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </HBox.margin>
+      </WebView>
+      <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="940.0" prefWidth="600.0">
+         <center>
+            <Pagination fx:id="pagination" prefHeight="46.0" prefWidth="600.0" BorderPane.alignment="CENTER" />
+         </center>
+         <HBox.margin>
+            <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+         </HBox.margin>
+      </BorderPane>
+   </children>
+</HBox>

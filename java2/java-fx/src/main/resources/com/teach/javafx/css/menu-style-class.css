@@ -1,0 +1,9 @@
+.tree-view .tree-cell {
+     /* 设置文本颜色为绿色 */
+    -fx-background-color: black; /* 设置背景色为蓝色 */
+}
+
+.tree-view .tree-cell:filled:selected {
+    -fx-text-fill: black;
+    -fx-background-color: #C89871; /* 选中单元格时的背景色为黄色 */
+}

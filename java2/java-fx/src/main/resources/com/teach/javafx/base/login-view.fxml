@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<!-- 用户登录对话框FXML配置文件 对应页面交互控制类 com.teach.javafx.controller.base.LoginController -->
+
+<VBox fx:id="vbox" alignment="CENTER" prefHeight="300.0" prefWidth="368.0" spacing="20.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.base.LoginController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <VBox prefHeight="77.0" prefWidth="328.0">
+      <children>
+         <FlowPane alignment="CENTER_LEFT" prefHeight="33.0" prefWidth="328.0">
+            <children>
+               <Label text="快速登陆：">
+                  <font>
+                     <Font name="System Bold" size="12.0" />
+                  </font></Label>
+            </children>
+         </FlowPane>
+         <GridPane>
+           <columnConstraints>
+               <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+             <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+             <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+           </columnConstraints>
+           <rowConstraints>
+             <RowConstraints minHeight="10.0" prefHeight="30.0" valignment="CENTER" vgrow="SOMETIMES" />
+           </rowConstraints>
+            <children>
+               <Button mnemonicParsing="false" onAction="#AdminLogin" style="-fx-background-color: #C89871;" text="管理员登录" textFill="WHITE">
+                  <font>
+                     <Font name="System Bold Italic" size="12.0" />
+                  </font></Button>
+               <Button mnemonicParsing="false" onAction="#StudentLogin" style="-fx-background-color: #C89871;" text="学生登录" textFill="WHITE" GridPane.columnIndex="1">
+                  <GridPane.margin>
+                     <Insets left="6.0" />
+                  </GridPane.margin>
+                  <font>
+                     <Font name="System Bold" size="12.0" />
+                  </font></Button>
+               <Button mnemonicParsing="false" onAction="#TeacherLogin" style="-fx-background-color: #C89871;" text="教师登录" textFill="WHITE" GridPane.columnIndex="2">
+                  <font>
+                     <Font name="System Bold Italic" size="12.0" />
+                  </font></Button>
+            </children>
+         </GridPane>
+      </children>
+   </VBox>
+
+    <HBox>
+        <ImageView fx:id="imageView" fitHeight="406.0" fitWidth="124.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../picture/glogo.png" />
+            </image></ImageView>
+        <GridPane>
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="95.0" minWidth="10.0" prefWidth="59.5" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="140.5" minWidth="10.0" prefWidth="140.5" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <Label style="-fx-background-color: #fbefde;" text="用户名">
+                    <GridPane.margin>
+                        <Insets right="5.0" />
+                    </GridPane.margin>
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font></Label>
+                <TextField fx:id="usernameField" GridPane.columnIndex="1" />
+                <Label style="-fx-background-color: #fbefde;" text="密码" GridPane.rowIndex="1">
+                    <GridPane.margin>
+                        <Insets right="5.0" />
+                    </GridPane.margin>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+                </Label>
+                <PasswordField fx:id="passwordField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            </children>
+        </GridPane>
+    </HBox>
+    <FlowPane alignment="CENTER" prefHeight="39.0" prefWidth="276.0">
+        <children>
+            <Button fx:id="loginButton" onAction="#onLoginButtonClick" style="-fx-background-color: #C89871;" text="登录" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets right="20.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            </Button>
+            <Button fx:id="registrationButton" onAction="#onRegistrationButtonClick" style="-fx-background-color: #C89871;" text="注册" textFill="WHITE">
+            <font>
+               <Font name="System Bold Italic" size="12.0" />
+            </font></Button>
+        </children>
+    </FlowPane>
+</VBox>

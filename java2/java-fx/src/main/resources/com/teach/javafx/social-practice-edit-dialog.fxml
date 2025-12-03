@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" spacing="20.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.SocialPracticeEditController">
+    <padding>
+        <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+    </padding>
+    <GridPane prefHeight="230.0" prefWidth="300.0" vgap="5.0">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="114.0" minWidth="10.0" prefWidth="114.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="140.5" minWidth="10.0" prefWidth="86.66666666666666" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="45.000000000000014" minHeight="10.0" prefHeight="33.33333333333333" vgrow="SOMETIMES" />
+         <RowConstraints maxHeight="36.66666666666666" minHeight="13.666666666666657" prefHeight="22.666666666666657" />
+         <RowConstraints maxHeight="47.66666666666666" minHeight="24.666666666666657" prefHeight="31.666666666666657" />
+         <RowConstraints maxHeight="29.666666666666657" minHeight="12.333333333333343" prefHeight="29.666666666666657" />
+        </rowConstraints>
+        <children>
+            <Label text="学生" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="studentComboBox" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="实践编号" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="numField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="实践名称" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="nameField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="类别" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="categoryComboBox" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label text="时间" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <DatePicker fx:id="timePick" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <Label text="地点" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="placeField" prefHeight="10.0" prefWidth="141.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+        </children>
+    </GridPane>
+    <FlowPane alignment="CENTER" prefHeight="40.0" prefWidth="300.0" BorderPane.alignment="CENTER">
+        <children>
+            <Button mnemonicParsing="false" onAction="#okButtonClick" style="-fx-background-color: #C89871;" text="确认" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets right="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#cancelButtonClick" style="-fx-background-color: #C89871;" text="取消" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets left="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold Italic" size="12.0" />
+            </font>
+            </Button>
+        </children>
+    </FlowPane>
+</VBox>

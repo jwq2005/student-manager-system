@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="676.0" prefWidth="1242.0" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.AdminFamilyTableController">
+    <top>
+        <HBox id="HBox" alignment="CENTER_LEFT" prefHeight="0.0" prefWidth="854.0" spacing="5.0" style="-fx-background-color: C89871;">
+            <children>
+                <Pane prefHeight="-1.0" prefWidth="-1.0" HBox.hgrow="ALWAYS" />
+            </children>
+            <padding>
+                <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" prefHeight="390.0" prefWidth="719.0" style="-fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="nameColumn" prefWidth="150.0" style="-fx-background-color: #fbefde;" text="姓名" />
+                <TableColumn fx:id="genderColumn" prefWidth="100.0" style="-fx-background-color: #fbefde;" text="性别" />
+                <TableColumn fx:id="ageColumn" prefWidth="100.0" style="-fx-background-color: #fbefde;" text="年龄" />
+                <TableColumn fx:id="cardColumn" prefWidth="211.33338928222656" style="-fx-background-color: #fbefde;" text="身份证号" />
+                <TableColumn fx:id="unitColumn" prefWidth="100.6666259765625" style="-fx-background-color: #fbefde;" text="单位" />
+                <TableColumn fx:id="telephoneColumn" prefWidth="222.66665649414062" style="-fx-background-color: #fbefde;" text="联系电话" />
+                <TableColumn fx:id="relationColumn" prefWidth="145.33333333333337" style="-fx-background-color: #fbefde;" text="关系" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

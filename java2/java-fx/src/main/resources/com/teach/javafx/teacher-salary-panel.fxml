@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.TeacherSalaryController">
+    <top>
+        <HBox alignment="CENTER_LEFT" prefHeight="45.0" prefWidth="793.0" style="-fx-background-color: #433D3B;">
+            <children>
+                <FlowPane alignment="TOP_LEFT" prefHeight="40.0" prefWidth="200.0">
+                    <children>
+
+                    </children>
+                </FlowPane>
+                <FlowPane alignment="TOP_RIGHT" prefHeight="40.0" prefWidth="500.0">
+                    <children>
+
+
+                    </children>
+                </FlowPane>
+            </children>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" prefHeight="355.0" prefWidth="621.0" style="-fx-background-color: #fbefde;" BorderPane.alignment="CENTER">
+            <columns>
+                <TableColumn fx:id="dateColumn" prefWidth="140.00002539157867" style="-fx-background-color: #fbefde;" text="日期" />
+                <TableColumn fx:id="basicSalaryColumn" prefWidth="112.0" style="-fx-background-color: #fbefde;" text="基础工资" />
+                <TableColumn fx:id="deductedWageColumn" prefWidth="119.33331298828125" style="-fx-background-color: #fbefde;" text="扣除工资" />
+                <TableColumn fx:id="bonusColumn" prefWidth="120.6666259765625" style="-fx-background-color: #fbefde;" text="奖金" />
+                <TableColumn fx:id="faxColumn" prefWidth="137.33340454101562" style="-fx-background-color: #fbefde;" text="税额" />
+                <TableColumn fx:id="finalWageColumn" prefWidth="145.3333740234375" style="-fx-background-color: #fbefde;" text="实际工资" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

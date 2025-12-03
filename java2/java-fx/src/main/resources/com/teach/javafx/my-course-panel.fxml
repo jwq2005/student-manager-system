@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.MyCourseController">
+    <top>
+        <HBox id="HBox" alignment="CENTER_LEFT" prefHeight="25.0" prefWidth="1965.0" spacing="5.0" style="-fx-background-color: #433D3B;">
+            <children>
+                <Pane prefHeight="-1.0" prefWidth="-1.0" HBox.hgrow="ALWAYS" />
+            </children>
+            <padding>
+                <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" style="-fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="courseNameColumn" prefWidth="68.99999495347356" style="-fx-background-color: #fbefde;" text="课程名称" />
+                <TableColumn fx:id="openingUnitColumn" prefWidth="70.33335876464844" style="-fx-background-color: #fbefde;" text="开课单位" />
+                <TableColumn fx:id="courseNumColumn" prefWidth="76.66668701171875" style="-fx-background-color: #fbefde;" text="课程编号" />
+                <TableColumn fx:id="numberColumn" prefWidth="61.6666259765625" style="-fx-background-color: #fbefde;" text="课序号" />
+                <TableColumn fx:id="teacherNameColumn" prefWidth="60.33331298828125" style="-fx-background-color: #fbefde;" text="授课教师" />
+                <TableColumn fx:id="totalHoursColumn" minWidth="0.0" prefWidth="48.333343505859375" style="-fx-background-color: #fbefde;" text="总学时" />
+                <TableColumn fx:id="creditColumn" minWidth="0.0" prefWidth="37.3333740234375" style="-fx-background-color: #fbefde;" text="学分" />
+                <TableColumn fx:id="coursePropertyColumn" prefWidth="66.0" style="-fx-background-color: #fbefde;" text="课程属性" />
+                <TableColumn fx:id="courseNatureColumn" minWidth="0.0" prefWidth="98.666748046875" style="-fx-background-color: #fbefde;" text="课程性质" />
+                <TableColumn fx:id="timeColumn" prefWidth="137.6666259765625" style="-fx-background-color: #fbefde;" text="上课时间" />
+                <TableColumn fx:id="placeColumn" prefWidth="130.3333740234375" style="-fx-background-color: #fbefde;" text="上课地点" />
+                <TableColumn fx:id="materialColumn" prefWidth="93.33331298828125" style="-fx-background-color: #fbefde;" text="教材" />
+                <TableColumn fx:id="courseWareColumn" prefWidth="90.33331298828125" style="-fx-background-color: #fbefde;" text="课件" />
+                <TableColumn fx:id="referenceColumn" prefWidth="91.3333740234375" style="-fx-background-color: #fbefde;" text="参考资料" />
+                <TableColumn fx:id="editColumn" prefWidth="120.0" style="-fx-background-color: #fbefde;" text="操作" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

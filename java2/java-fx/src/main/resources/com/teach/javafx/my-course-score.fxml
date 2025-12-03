@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="434.0" prefWidth="719.0" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.MyCourseScoreController">
+    <top>
+        <HBox id="HBox" alignment="CENTER_LEFT" prefHeight="0.0" prefWidth="854.0" spacing="5.0" style="-fx-background-color: #C89871;">
+            <children>
+                <Pane prefHeight="-1.0" prefWidth="-1.0" HBox.hgrow="ALWAYS" />
+            </children>
+            <padding>
+                <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" prefHeight="390.0" prefWidth="719.0" style="-fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="courseNameColumn" prefWidth="100.0" style="-fx-background-color: #fbefde;" text="课程名称" />
+                <TableColumn fx:id="highestColumn" prefWidth="70.0" style="-fx-background-color: #fbefde;" text="最高成绩" />
+                <TableColumn fx:id="lowestColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="最低成绩" />
+                <TableColumn fx:id="averMColumn" prefWidth="151.33338928222656" style="-fx-background-color: #fbefde;" text="平均成绩" />
+                <TableColumn fx:id="averGPAColumn" prefWidth="72.6666259765625" style="-fx-background-color: #fbefde;" text="平均绩点" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+                <TableColumn style="-fx-background-color: #fbefde;" />
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="406.0" prefWidth="442.0" spacing="20.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.InternshipEditController">
+    <padding>
+        <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+    </padding>
+    <GridPane prefHeight="328.0" prefWidth="363.0" vgap="5.0">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="156.0" minWidth="10.0" prefWidth="155.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="140.5" minWidth="10.0" prefWidth="87.66666666666666" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints maxHeight="32.0" minHeight="10.0" prefHeight="24.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="50.00000000000001" minHeight="10.0" prefHeight="30.000000000000007" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="61.33333333333333" minHeight="10.0" prefHeight="34.3333257039388" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="53.66667429606119" minHeight="16.333333333333343" prefHeight="33.999999999999986" />
+            <RowConstraints maxHeight="44.66666666666666" minHeight="22.666666666666657" prefHeight="30.666666666666657" />
+            <RowConstraints maxHeight="47.0" minHeight="12.333333333333343" prefHeight="32.0" />
+         <RowConstraints maxHeight="26.666666666666657" minHeight="16.333333333333343" prefHeight="26.666666666666657" />
+         <RowConstraints />
+         <RowConstraints />
+        </rowConstraints>
+        <children>
+            <Label text="学生" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="studentComboBox" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="实习编号" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="numField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="实习名称" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="nameField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="实习单位" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="unitField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label text="职位" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="positionComboBox" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <Label text="开始时间" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <DatePicker fx:id="timePick1" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <Label text="结束时间" GridPane.columnIndex="0" GridPane.rowIndex="6">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <DatePicker fx:id="endTimePick" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+            <Label text="地点" GridPane.columnIndex="0" GridPane.rowIndex="7">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="placeField" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+            <Label text="企业评价" GridPane.columnIndex="0" GridPane.rowIndex="8">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="assessmentComboBox" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+        </children>
+    </GridPane>
+    <FlowPane alignment="CENTER" prefHeight="71.0" prefWidth="363.0" BorderPane.alignment="CENTER">
+        <children>
+            <Button mnemonicParsing="false" onAction="#okButtonClick" style="-fx-background-color: #C89871;" text="确认" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets right="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#cancelButtonClick" style="-fx-background-color: #C89871;" text="取消" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets left="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold Italic" size="12.0" />
+            </font>
+            </Button>
+        </children>
+    </FlowPane>
+</VBox>

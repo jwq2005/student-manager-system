@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxWidth="600.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.CourseChooseShowController">
+    <top>
+        <HBox id="HBox" alignment="CENTER_LEFT" prefHeight="0.0" prefWidth="854.0" spacing="5.0">
+            <children>
+                <Pane prefHeight="-1.0" prefWidth="-1.0" HBox.hgrow="ALWAYS" />
+            </children>
+            <padding>
+                <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" prefHeight="427.0" prefWidth="593.0" style="-fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="courseColumn" prefWidth="120.0" style="-fx-background-color: #fbefde;" text="课程" />
+                <TableColumn fx:id="creditColumn" prefWidth="100.0" style="-fx-background-color: #fbefde;" text="学分" />
+                <TableColumn fx:id="totalHoursColumn" prefWidth="105.0" style="-fx-background-color: #fbefde;" text="总学时" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="975.0" style="-fx-background-color: #fbefde;" />
+
+            </columns>
+        </TableView>
+    </center>
+   <bottom>
+      <FlowPane maxHeight="20.0" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #433D3B;" BorderPane.alignment="CENTER">
+         <children>
+             <TextField fx:id="totalCreditField" disable="true" style="-fx-background-color: #ffffff;" />
+             <Label text="总学分" textFill="WHITE">
+               <font>
+                  <Font name="System Bold Italic" size="12.0" />
+               </font></Label>
+         </children>
+      </FlowPane>
+   </bottom>
+</BorderPane>

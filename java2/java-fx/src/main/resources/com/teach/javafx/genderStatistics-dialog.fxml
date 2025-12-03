@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="498.0" prefWidth="837.0" style="-fx-background-color: #433D3B;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.GenderStatisticsController">
+    <children>
+        <TableView fx:id="dataTableView" layoutY="23.0" prefHeight="408.0" prefWidth="827.0" style="-fx-background-color: -fx-background-color; -fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="gradeColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="年级" />
+                <TableColumn fx:id="maleColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="男生人数" />
+                <TableColumn fx:id="femaleColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="女生人数" />
+                <TableColumn fx:id="massColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="群众人数" />
+                <TableColumn fx:id="tuanColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="团员人数" />
+                <TableColumn fx:id="dangColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="党员人数" />
+                <TableColumn fx:id="singleColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="单身人数" />
+                <TableColumn fx:id="marriedColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="已婚人数" />
+                <TableColumn fx:id="divorcedColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="离异人数" />
+                <TableColumn fx:id="widowedColumn" prefWidth="75.0" style="-fx-background-color: #fbefde;" text="丧偶人数" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+                <TableColumn style="-fx-background-color: #fbefde;" />
+
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

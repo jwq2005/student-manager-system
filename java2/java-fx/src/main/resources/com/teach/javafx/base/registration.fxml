@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" spacing="20.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.base.RegistrationController">
+    <padding>
+        <Insets bottom="10.0" left="20.0" right="20.0" top="10.0" />
+    </padding>
+    <GridPane alignment="CENTER" vgap="5.0">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="135.66665903727215" minWidth="10.0" prefWidth="121.66665903727214" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="231.0" minWidth="10.0" prefWidth="179.00000762939453" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints maxHeight="58.0" minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="32.666666666666664" minHeight="0.0" prefHeight="0.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="60.666666666666664" minHeight="10.0" prefHeight="31.0" vgrow="SOMETIMES" />
+         <RowConstraints maxHeight="55.66666666666666" minHeight="28.33333333333333" prefHeight="34.00000762939453" />
+         <RowConstraints maxHeight="43.99999237060547" minHeight="28.333333333333343" prefHeight="34.0" />
+         <RowConstraints maxHeight="33.33333333333334" minHeight="28.333333333333343" prefHeight="29.0" />
+         <RowConstraints maxHeight="28.333333333333343" minHeight="28.333333333333343" prefHeight="28.333333333333343" />
+        </rowConstraints>
+        <children>
+            <Label text="我的身份" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <ComboBox fx:id="roleComboBox" maxWidth="100.0" minWidth="50.0" prefWidth="50.0" style="-fx-background-color: #C89871;" GridPane.columnIndex="1" GridPane.rowIndex="0">
+            <GridPane.margin>
+               <Insets left="5.0" />
+            </GridPane.margin></ComboBox>
+            <Label text="用户名" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="usernameField" maxWidth="110.0" minWidth="50.0" prefWidth="50.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Label text="真实姓名" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="perNameField" maxWidth="110.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <Label text="密码" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="passwordField" maxWidth="110.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <Label text="确认密码" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="passwordConfirmationField" maxWidth="110.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <Label text="邮箱" GridPane.columnIndex="0" GridPane.rowIndex="6">
+                <GridPane.margin>
+                    <Insets right="5.0" />
+                </GridPane.margin>
+            </Label>
+            <TextField fx:id="emailField" maxWidth="110.0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+        </children>
+    </GridPane>
+    <FlowPane alignment="CENTER" prefHeight="40.0" prefWidth="300.0" BorderPane.alignment="CENTER">
+        <children>
+            <Button mnemonicParsing="false" onAction="#okButtonClick" style="-fx-background-color: #C89871;" text="确认" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets right="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#cancelButtonClick" style="-fx-background-color: #C89871;" text="取消" textFill="WHITE">
+                <FlowPane.margin>
+                    <Insets left="10.0" />
+                </FlowPane.margin>
+            <font>
+               <Font name="System Bold Italic" size="12.0" />
+            </font>
+            </Button>
+        </children>
+    </FlowPane>
+</VBox>

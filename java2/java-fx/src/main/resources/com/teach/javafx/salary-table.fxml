@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="796.0" prefWidth="1826.0" style="-fx-background-color: #433D3B;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.SalaryController">
+   <top>
+      <HBox alignment="CENTER_LEFT" prefHeight="0.0" prefWidth="1826.0">
+         <children>
+            <FlowPane alignment="TOP_LEFT" prefHeight="40.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#onAddButtonClick" style="-fx-background-color: #C89871;" text="添加" textFill="WHITE">
+                     <FlowPane.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </FlowPane.margin>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#onEditButtonClick" style="-fx-background-color: #C89871;" text="修改" textFill="WHITE">
+                     <FlowPane.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </FlowPane.margin>
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font>
+                  </Button>
+                  <Button mnemonicParsing="false" onAction="#onDeleteButtonClick" style="-fx-background-color: #C89871;" text="删除" textFill="WHITE">
+                     <FlowPane.margin>
+                        <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                     </FlowPane.margin>
+                     <font>
+                        <Font name="System Bold Italic" size="12.0" />
+                     </font>
+                  </Button>
+               </children>
+            </FlowPane>
+            <Pane prefHeight="45.0" prefWidth="1216.0">
+               <children>
+                  <FlowPane layoutX="796.0" prefHeight="45.0" prefWidth="406.0">
+                     <children>
+                        <Label text="教师" textFill="WHITE">
+                           <FlowPane.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </FlowPane.margin>
+                           <font>
+                              <Font name="System Bold" size="12.0" />
+                           </font>
+                        </Label>
+                        <ComboBox fx:id="teacherComboBox" style="-fx-background-color: #C89871;">
+                           <FlowPane.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </FlowPane.margin>
+                        </ComboBox>
+                        <Button mnemonicParsing="false" onAction="#onQueryButtonClick" style="-fx-background-color: #C89871;" text="查询" textFill="WHITE">
+                           <FlowPane.margin>
+                              <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                           </FlowPane.margin>
+                           <font>
+                              <Font name="System Bold Italic" size="12.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </FlowPane>
+               </children>
+            </Pane>
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <TableView fx:id="dataTableView" prefHeight="355.0" prefWidth="790.0" style="-fx-background-color: #fbefde;" BorderPane.alignment="CENTER">
+        <columns>
+           <TableColumn fx:id="teacherNumColumn" prefWidth="114.66667175292969" style="-fx-background-color: #fbefde;" text="学号" />
+           <TableColumn fx:id="teacherNameColumn" prefWidth="114.66667175292969" style="-fx-background-color: #fbefde;" text="教师" />
+          <TableColumn fx:id="dateColumn" prefWidth="114.66667175292969" style="-fx-background-color: #fbefde;" text="日期" />
+          <TableColumn fx:id="basicSalaryColumn" prefWidth="138.0" style="-fx-background-color: #fbefde;" text="基础工资" />
+            <TableColumn fx:id="deductedWageColumn" prefWidth="119.33331298828125" style="-fx-background-color: #fbefde;" text="扣除工资" />
+            <TableColumn fx:id="bonusColumn" prefWidth="86.66665649414062" style="-fx-background-color: #fbefde;" text="奖金" />
+            <TableColumn fx:id="faxColumn" prefWidth="109.3333740234375" style="-fx-background-color: #fbefde;" text="税额" />
+            <TableColumn fx:id="finalWageColumn" prefWidth="118.0" style="-fx-background-color: #fbefde;" text="实际工资" />
+           <TableColumn fx:id="editColumn" prefWidth="79.0" style="-fx-background-color: #fbefde;" text="操作" />
+           <TableColumn style="-fx-background-color: #fbefde;" />
+           <TableColumn style="-fx-background-color: #fbefde;" />
+           <TableColumn style="-fx-background-color: #fbefde;" />
+           <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+           <TableColumn prefWidth="775.0" style="-fx-background-color: #fbefde;" />
+
+        </columns>
+      </TableView>
+   </center>
+</BorderPane>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="371.0" prefWidth="536.0" style="-fx-background-color: #fbefde;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.ActivityStudentEditController">
+    <children>
+        <GridPane alignment="CENTER" prefHeight="267.0" prefWidth="536.0" vgap="5.0">
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="59.5" minWidth="10.0" prefWidth="59.5" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="140.5" minWidth="10.0" prefWidth="140.5" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints maxHeight="74.33331298828126" minHeight="10.0" prefHeight="38.333333333333336" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="71.33332570393881" minHeight="28.000020345052093" prefHeight="40.00001017252603" />
+            <RowConstraints maxHeight="48.66669464111328" minHeight="25.333323160807282" prefHeight="39.99997965494791" />
+            <RowConstraints maxHeight="51.333343505859375" minHeight="23.333333333333343" prefHeight="38.66667683919272" />
+            <RowConstraints maxHeight="42.666666666666686" minHeight="30.666656494140625" prefHeight="39.33332316080731" />
+            </rowConstraints>
+            <children>
+
+
+                <TextField fx:id="activityNameField" GridPane.columnIndex="1" />
+                <Label prefHeight="15.0" prefWidth="55.0" text="活动名称" />
+                <TextField fx:id="activityNumField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <Label prefHeight="15.0" prefWidth="55.0" text="活动编号" GridPane.rowIndex="1" />
+                <Label prefHeight="15.0" prefWidth="53.0" text="活动日期" GridPane.rowIndex="2" />
+                <TextField fx:id="dateField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                <TextField fx:id="typeField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                <Label prefHeight="15.0" prefWidth="55.0" text="活动类型" GridPane.rowIndex="3" />
+                <TextField fx:id="participantLimitField" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                <Label prefHeight="15.0" prefWidth="55.0" text="参与人数" GridPane.rowIndex="4" />
+                <TextField fx:id="availableSlotsField" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                <Label prefHeight="15.0" prefWidth="55.0" text="剩余名额" GridPane.rowIndex="5" />
+            </children>
+        </GridPane>
+        <FlowPane alignment="CENTER" prefHeight="66.0" prefWidth="536.0" style="-fx-background-color: #fbefde;">
+            <children>
+                <Button mnemonicParsing="false" onAction="#okButtonClick" style="-fx-background-color: #C89871;" text="确认" textFill="WHITE">
+                    <FlowPane.margin>
+                        <Insets right="10.0" />
+                    </FlowPane.margin>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+                </Button>
+                <Button mnemonicParsing="false" onAction="#cancelButtonClick" style="-fx-background-color: #C89871;" text="取消" textFill="WHITE">
+                    <FlowPane.margin>
+                        <Insets left="10.0" />
+                    </FlowPane.margin>
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+                </Button>
+            </children>
+        </FlowPane>
+    </children>
+</VBox>

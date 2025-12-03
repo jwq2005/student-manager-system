@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane style="-fx-background-color: #C89871;" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.teach.javafx.controller.AdminActivityStudentController">
+    <top>
+        <HBox id="HBox" alignment="CENTER_LEFT" prefHeight="3.0" prefWidth="813.0" spacing="5.0">
+            <children>
+                <FlowPane alignment="TOP_LEFT" prefHeight="40.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                    <children>
+
+                    </children>
+                </FlowPane>
+                <Pane prefHeight="-1.0" prefWidth="-1.0" HBox.hgrow="ALWAYS" />
+                <FlowPane alignment="TOP_RIGHT" prefHeight="40.0" prefWidth="500.0" BorderPane.alignment="CENTER">
+                    <children>
+
+                    </children>
+                </FlowPane>
+            </children>
+            <padding>
+                <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="dataTableView" style="-fx-background-color: #fbefde;">
+            <columns>
+                <TableColumn fx:id="activityNameColumn" prefWidth="136.00000250339508" style="-fx-background-color: #fbefde;" text="活动名称" />
+                <TableColumn fx:id="activityNumColumn" prefWidth="95.99999237060547" style="-fx-background-color: #fbefde;" text="活动编号" />
+                <TableColumn fx:id="studentNameColumn" prefWidth="126.00000250339508" style="-fx-background-color: #fbefde;" text="学生姓名" />
+                <TableColumn fx:id="studentNumColumn" prefWidth="105.99999237060547" style="-fx-background-color: #fbefde;" text="学号" />
+                <TableColumn fx:id="dateColumn" prefWidth="101.99998474121094" style="-fx-background-color: #fbefde;" text="活动日期" />
+                <TableColumn fx:id="typeColumn" prefWidth="120.66668701171875" style="-fx-background-color: #fbefde;" text="活动类型" />
+                <TableColumn fx:id="participantLimitColumn" prefWidth="102.6666259765625" style="-fx-background-color: #fbefde;" text="参与人数" />
+                <TableColumn fx:id="availableSlotsColumn" prefWidth="100.6666259765625" style="-fx-background-color: #fbefde;" text="剩余名额" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn style="-fx-background-color: #fbefde;" />
+                <TableColumn prefWidth="975.0" style="-fx-background-color: #fbefde;" />
+
+                <TableColumn style="-fx-background-color: #fbefde;" />
+
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
